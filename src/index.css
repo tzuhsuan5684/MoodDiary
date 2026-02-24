@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F8F4E6;
+  /* warm beige background */
+  font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #5D5045;
+  /* warm brown text */
+}
+
+/* Base styles for scrollbars and inputs */
+* {
+  box-sizing: border-box;
+}
+
+textarea {
+  font-family: inherit;
+}
